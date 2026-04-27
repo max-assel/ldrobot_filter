@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ldrobot_filter</name>
+  <version>0.0.0</version>
+  <description>The ldrobot_filter package</description>
+
+  <maintainer email="mass@gatech.edu">Max Asselmeier</maintainer>
+
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>cmake_clang_tools</build_depend>
+
+  <depend>rclcpp</depend>
+
+  <export>                               
+   <build_type>ament_cmake</build_type>
+  </export>
+
+</package>
