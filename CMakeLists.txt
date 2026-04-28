@@ -23,6 +23,7 @@ find_package(ament_cmake REQUIRED)
 ################
 set(dependencies
     rclcpp
+    sensor_msgs
 )
 
 foreach(dependency IN ITEMS ${dependencies})
